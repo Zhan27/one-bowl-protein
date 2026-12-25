@@ -2,8 +2,8 @@
 from pathlib import Path
 
 LINE = (
-    "Greek yogurt, whey, frozen berries, crushed walnuts: 38g protein, "
-    "five minutes, one bowl - cheesecake that lifts."
+    "Stir Greek yogurt, whey, frozen berries and walnuts: 38g protein, "
+    "5 minutes, 1 bowl - cheesecake with a gym membership."
 )
 assert 1 <= len(LINE) <= 160, len(LINE)
 
